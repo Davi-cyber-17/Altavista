@@ -1,0 +1,101 @@
+/* Tema visual: azul entardecer + dourado. Só aparência; remova o <link> para voltar ao anterior. */
+:root{--navy:#0c1a35;--gold:#cda969;--glass:rgba(22,36,68,.68);--line:rgba(190,208,240,.24);font-family:Figtree,Arial,sans-serif;background:var(--navy)}
+#experience,#loading{background:var(--navy)}
+#shade{background:linear-gradient(90deg,rgba(12,26,53,.88),rgba(22,40,78,.45) 33%,transparent 58%,rgba(22,40,78,.3)),linear-gradient(0deg,rgba(10,22,46,.95),transparent 27%,transparent 80%,rgba(12,26,53,.75))}
+h1,h2,h3{font-family:Michroma,Figtree,sans-serif;font-weight:400}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline-color:var(--gold)}
+input[type=range]{accent-color:var(--gold)}
+
+.topbar{border:0}
+.desktop-nav{gap:4px;padding:6px;border:1px solid var(--line);border-radius:99px;background:var(--glass);backdrop-filter:blur(16px)}
+.desktop-nav button{padding:11px 17px;border-radius:99px;font-weight:600}
+.desktop-nav button:hover{background:#ffffff14}
+.desktop-nav .current{background:#ffffff1f;color:#f3d9a6}
+.desktop-nav .current:after{display:none}
+.outline{background:var(--gold);border-color:var(--gold);color:var(--navy);border-radius:99px;font-weight:600;padding:14px 22px}
+.outline span{color:var(--navy)}
+.iconbtn{background:var(--glass)}
+
+.hero-content h1{font-family:Michroma,Figtree,Arial,sans-serif;font-size:clamp(28px,2.9vw,50px);line-height:1.3;letter-spacing:-.01em;text-transform:uppercase}
+.hero-content h1 em{font-style:normal;color:inherit}
+.hero-content p{font-size:15px;color:#e3e9f5;max-width:390px}
+.eyebrow{color:#efcb8c}
+.primary{background:#fff;border-color:#fff;color:var(--navy);border-radius:99px;padding:15px 26px}
+.primary:hover{background:#f3dfb6}
+.textlink{border:1px solid var(--line);border-radius:99px;padding:14px 22px;background:#0c1a3566;display:inline-block}
+
+#floor-panel,#room-card,#menu-pop,#modal{background:var(--glass);border:1px solid var(--line);border-radius:16px;backdrop-filter:blur(18px)}
+#modal{background:rgba(17,31,62,.97)}
+select{background:#1b2d55;border-color:var(--line);border-radius:10px}
+.floor-control button{border-radius:50%}
+.panel-link{justify-content:center;gap:12px;margin-top:6px;padding:13px;border:1px solid var(--line);border-radius:99px;color:#fff}
+.panel-link:hover{border-color:var(--gold)}
+#floor-marker b{border-radius:99px;background:var(--glass)}
+
+.utility,.light-toggle{background:var(--glass);border-color:var(--line);border-radius:99px;backdrop-filter:blur(12px)}
+.light-toggle button{border-radius:99px}
+.light-toggle .active{background:var(--gold);color:var(--navy)}
+#intro-footer>*:first-child>*{border-left:1px solid var(--line);padding-left:18px}
+#loading span{border-top-color:var(--gold)}
+#fallback p,#toast{background:#14244a;border-radius:99px}
+
+/* Correções: contraste e desempenho */
+*{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+:root{--glass:rgba(21,35,67,.9)}
+#room-card,#room-card :is(h2,h3,p,span,button){color:#fff}
+#room-card .room-top,#room-card #room-kicker{color:#efcb8c}
+#experience:not(.facade) #shade{background:linear-gradient(0deg,rgba(9,19,40,.96),rgba(9,19,40,.75) 14%,transparent 28%,transparent 82%,rgba(12,26,53,.7))}
+#timeline,#timeline button,#timeline-caption{color:#eef2fb}
+#room-card #room-action,#room-card #room-action span{color:#fff;border-color:var(--gold)}
+
+/* Usabilidade */
+#ajuda{font-weight:700;font-size:18px}
+#dica{position:fixed;z-index:4;top:96px;left:50%;translate:-50%;margin:0;padding:9px 18px;border-radius:99px;background:var(--glass);border:1px solid var(--line);font-size:13px;color:#fff;width:max-content;max-width:90vw;text-align:center;pointer-events:none}
+button{transition:background-color .2s,border-color .2s}
+.utility:hover,.iconbtn:hover,.light-toggle button:hover{border-color:var(--gold)}
+#utilities .light-toggle button[data-dica]{width:auto;padding:4px 10px;line-height:1.1}
+#utilities .light-toggle button[data-dica]::after{content:attr(data-dica);display:block;font-size:9px;margin-top:2px}
+.light-toggle{height:auto}
+#guia{border:1px solid var(--line);border-radius:20px;background:#14244a;color:#fff;padding:28px;width:min(440px,92vw)}
+#guia::backdrop{background:#071229cc}
+#guia h2{font-size:20px;margin-bottom:12px}
+#guia ol{padding-left:20px}#guia li{margin:14px 0}#guia li::marker{color:var(--gold)}
+#guia span{display:block;font-size:14px;color:#cdd7ee;line-height:1.5}
+
+
+#utilities .light-toggle{border-radius:22px;padding:4px}
+#utilities .light-toggle button[data-dica]{height:auto;min-height:40px;border-radius:18px}
+body:has(#walk-hint:not([hidden])) #dica{display:none}
+
+/* Menos informação, foco no 3D */
+#intro-footer>div,.hero-content .eyebrow,#timeline-caption,#floor-panel .panel-top span,#floor-panel p,#utilities .light-toggle button[data-dica]::after{display:none!important}
+#intro-footer{justify-content:flex-end;gap:20px}
+#scroll-start{display:none}
+#intro-footer small{opacity:.6;font-size:10px}
+footer.bottom{border:0}
+.hero-content h1{font-size:clamp(26px,2.4vw,40px)}
+.hero-content p{font-size:14px;max-width:320px}
+.textlink{border:0;background:none}
+#floor-panel{width:210px;padding:18px}
+#floor-panel .panel-link{font-size:12px;padding:10px}
+#utilities{transform:scale(.88);transform-origin:right bottom}
+#utilities .light-toggle button[data-dica]{min-height:34px;width:34px;padding:0}
+.outline{padding:11px 18px}
+#dica{animation:sumir 6s forwards}
+#dica.nova{animation-name:sumir2}
+@keyframes sumir{80%{opacity:1}to{opacity:0;visibility:hidden}}
+@keyframes sumir2{80%{opacity:1}to{opacity:0;visibility:hidden}}
+
+
+#floor-panel .panel-copy,#floor-panel hr{display:none}
+#dica{top:auto;bottom:62px}
+
+
+/* Identificação individual, integrada ao painel original. */
+#floor-info{display:grid;gap:3px;margin:0 0 10px;color:#e6e9ee;font-size:11px;line-height:1.2}
+#floor-identity{font-weight:600;color:#f1d7a6;font-size:13px;overflow-wrap:anywhere}
+#floor-area{font-size:18px;font-weight:600;color:#fff;letter-spacing:.01em}
+#floor-meta{font-size:10px;color:#c3cdda}
+#steps{overflow-x:auto;scrollbar-width:thin;max-width:100%}
+#steps button{flex-shrink:0;white-space:nowrap}
+

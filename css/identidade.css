@@ -1,0 +1,77 @@
+/* Identidade visual Altavista: azul-noite, dourado e marfim.
+   Só aparência. Remova o <link> no index.html para voltar ao visual anterior. */
+:root{
+  --navy:#0c1a35;--surface:#101e3b;--raised:#172849;--gold:#d3b070;--gold-hi:#e6c98f;
+  --ivory:#f6f3ec;--muted:#b7c2d9;--line:rgba(211,176,112,.2);--line-hi:rgba(211,176,112,.55);
+  --r:10px;--r-lg:16px;--shadow:0 24px 60px rgba(3,9,22,.45);
+  --title:Michroma,Figtree,Arial,sans-serif;--text:Figtree,Arial,sans-serif;
+  font-family:var(--text);color:var(--ivory);color-scheme:dark}
+body{-webkit-font-smoothing:antialiased}
+
+/* Botões: principal (dourado), secundário (contorno) e ícone */
+.primary,.outline,#modal .primary{background:var(--gold);border:1px solid var(--gold);color:var(--navy);border-radius:var(--r);font-weight:700;font-size:14px;letter-spacing:.01em}
+.primary:hover,.outline:hover{background:var(--gold-hi);border-color:var(--gold-hi)}
+.outline{font-size:13px}.outline span{color:inherit}
+.textlink,.hero-content .textlink{border:1px solid rgba(246,243,236,.35);border-radius:var(--r);background:rgba(12,26,53,.45);padding:14px 20px;font-size:14px;font-weight:600;margin-left:10px}
+.textlink:hover{border-color:var(--gold)}.textlink span{color:var(--gold)}
+.panel-link,#floor-panel .panel-link,#room-card #room-action{border:1px solid var(--line-hi);border-radius:var(--r);font-weight:600;color:var(--ivory)}
+.panel-link:hover,#room-card #room-action:hover{background:rgba(211,176,112,.14)}
+.iconbtn,#timeline>button,.floor-control button{border:1px solid var(--line);border-radius:var(--r);background:rgba(16,30,59,.9)}
+#timeline>button:hover,.floor-control button:hover{border-color:var(--gold)}
+button:active:not(:disabled){translate:0 1px}
+
+/* Barra de luz e utilitários */
+.utility,.light-toggle,#utilities .light-toggle{background:rgba(16,30,59,.92);border:1px solid var(--line);border-radius:var(--r)}
+.utility{font-weight:600}
+#utilities .light-toggle button[data-dica],.light-toggle button{border-radius:7px}
+.light-toggle button.active{background:var(--gold);color:var(--navy)}
+#utilities{transform:none;bottom:108px}
+
+/* Textos */
+h1,h2,h3,#room-card h2,#modal-content h2,.result{font-family:var(--title);font-weight:400}
+h1,h2,h3{text-wrap:balance}p{text-wrap:pretty}
+.hero-content h1{font-size:clamp(30px,2.9vw,46px);text-transform:none;line-height:1.35;letter-spacing:-.025em;margin:0 0 22px;text-shadow:0 2px 24px rgba(6,14,32,.6)}
+.hero-content h1::after{content:"";display:block;width:56px;height:2px;background:var(--gold);margin-top:22px}
+.hero-content p{font-size:16px;line-height:1.65;color:#e4e9f4;max-width:360px}
+
+/* Painéis */
+#floor-panel,#room-card,#menu-pop,#panorama-tools,#walk-hint,#guia{background:rgba(16,30,59,.94);border:1px solid var(--line);border-radius:var(--r-lg);box-shadow:var(--shadow);color:var(--ivory)}
+#floor-panel{width:224px}
+.floor-value output{color:var(--ivory);font-weight:400}
+#floor-identity{color:var(--gold-hi)}#floor-meta{font-size:11px;color:var(--muted)}
+#room-card h2{font-size:20px;line-height:1.35}
+#room-card p{font-size:13px;color:var(--muted)}
+#menu-pop{background:var(--surface)}
+#menu-pop h2{font-family:var(--text);font-weight:700;font-size:14px;color:var(--gold-hi)}
+#menu-pop .menu-grid button{border-radius:12px}
+#dica,#toast,#floor-marker b{background:rgba(16,30,59,.95);border:1px solid var(--line);border-radius:var(--r)}
+#steps button{font-size:11px}#timeline-label{font-size:12px;letter-spacing:.04em;text-transform:none}
+
+/* Janelas (simulador, catálogo, galeria, planta, contato) */
+#modal{background:var(--surface);color:var(--ivory);border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow)}
+.modal-head{background:var(--surface);border-bottom:1px solid var(--line);color:var(--gold-hi);font-size:11px;letter-spacing:.14em;padding:12px 16px 12px 30px;z-index:2}
+.modal-head button,#hide-card{width:36px;height:36px;border-radius:var(--r);line-height:1}
+.modal-head button:hover{background:var(--raised)}
+#modal-content h2{font-size:clamp(21px,2.6vw,30px);line-height:1.4;color:var(--ivory)}
+#modal-content p,#modal-content .note{color:var(--muted)}
+#modal-content .note{font-size:13px}
+#modal-content label{color:var(--ivory);font-weight:600}
+#modal-content input:not([type=range]),#modal-content textarea,#modal-content select,select{background:var(--navy);color:var(--ivory);border:1px solid rgba(183,194,217,.35);border-radius:var(--r)}
+#modal-content input:focus,#modal-content textarea:focus{border-color:var(--gold);outline:2px solid rgba(211,176,112,.35);outline-offset:0}
+::placeholder{color:#8996b2}
+.modal-filters button,.secondary{border:1px solid var(--line-hi);border-radius:var(--r);color:var(--ivory);font-weight:600}
+.modal-filters button:hover,.secondary:hover{background:rgba(211,176,112,.14)}
+.modal-filters .active,.modal-filters .active:hover{background:var(--gold);border-color:var(--gold);color:var(--navy)}
+.property,.gallery-item{background:var(--raised);border:1px solid var(--line);border-radius:14px;overflow:hidden;color:var(--ivory)}
+.gallery-item:hover{border-color:var(--gold)}
+.property h3{font-size:15px;line-height:1.5}.property>div{padding:18px}
+.finance-grid input[type=range]{width:100%}
+.result{background:var(--navy);border:1px solid var(--line-hi);border-radius:14px;color:var(--gold-hi);font-size:clamp(22px,3vw,30px)}
+.plan-img{border-radius:var(--r)}
+
+/* Celular */
+
+
+/* Prédio nítido: sombra só atrás do texto e nas bordas */
+#experience.facade #shade{background:linear-gradient(90deg,rgba(12,26,53,.78),rgba(12,26,53,.32) 24%,transparent 40%),linear-gradient(0deg,rgba(10,22,46,.6),transparent 16%,transparent 88%,rgba(12,26,53,.45))}
+
